@@ -2,6 +2,11 @@
 
 AI-powered technical documentation search system. Upload any equipment manual and query it using natural language.
 
+
+> This project expects a technical manual PDF as input. No sample manual is
+> bundled here due to copyright — supply your own PDF and update the file
+> path in `1_load_pdf.py` before running.
+
 ![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.31+-red.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
